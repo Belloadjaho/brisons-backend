@@ -14,9 +14,11 @@ node_modules
 .env.*
 !.env.example
 
-# Fichiers uploadés (preuves de paiement, etc.)
+# Fichiers uploadés — on garde la structure avec .gitkeep
 uploads/*
 !uploads/.gitkeep
+!uploads/donations
+uploads/donations/*
 !uploads/donations/.gitkeep
 
 # Éditeurs / OS

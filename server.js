@@ -9,7 +9,17 @@ const adminRoutes = require('./routes/admin');
 
 const app = express();
 
-app.use(cors());
+// ✅ CORS : autorise le local + le site Vercel
+app.use(
+  cors({
+    origin: [
+      'http://localhost:5173',
+      'https://brisons-le-silence.vercel.app',
+    ],
+    credentials: true,
+  })
+);
+
 app.use(express.json());
 
 // ✅ Servir les fichiers uploadés (preuves de paiement, etc.)

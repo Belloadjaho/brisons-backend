@@ -27,4 +27,7 @@ uploads/donations/*
 .idea
 .DS_Store
 *.suo
-*.sw?
+*.sw?import-db.js
+brisons_le_silence.sql
+import-db.js
+brisons_le_silence.sql
